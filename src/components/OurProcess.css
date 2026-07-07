@@ -1,0 +1,197 @@
+.our-process-section {
+  position: relative;
+  background: #fdfdfd;
+  padding: 4rem 0 4rem 0;
+  overflow: hidden;
+}
+
+.our-process-section::before {
+  content: '';
+  position: absolute;
+  top: -20%;
+  left: -10%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(31, 130, 192, 0.05) 0%, rgba(255,255,255,0) 70%);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.our-process-section::after {
+  content: '';
+  position: absolute;
+  bottom: -20%;
+  right: -10%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(235, 108, 31, 0.05) 0%, rgba(255,255,255,0) 70%);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.section-subtitle-premium {
+  color: #eb6c1f;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.section-subtitle-premium::before,
+.section-subtitle-premium::after {
+  content: '';
+  height: 2px;
+  width: 40px;
+  background: #eb6c1f;
+  border-radius: 2px;
+}
+
+.section-title-premium {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: #1a1a1a;
+  margin-bottom: 4rem;
+  line-height: 1.2;
+}
+
+.section-title-premium span {
+  background: linear-gradient(135deg, #1f82c0, #eb6c1f);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Process Timeline Container */
+.process-track {
+  position: relative;
+  z-index: 2;
+}
+
+/* The connecting line for desktop */
+.process-track::before {
+  content: '';
+  position: absolute;
+  top: 130px; /* Aligned with the top of the cards roughly */
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(235, 108, 31, 0.3), transparent);
+  z-index: -1;
+}
+
+@media (max-width: 991px) {
+  .process-track::before {
+    display: none;
+  }
+}
+
+.process-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.04);
+  border-radius: 24px;
+  padding: 2.5rem 2rem;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  text-align: left;
+}
+
+.process-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 30px 60px rgba(31, 130, 192, 0.1);
+  border-color: rgba(31, 130, 192, 0.2);
+  background: #ffffff;
+}
+
+.process-step-number {
+  position: absolute;
+  right: -10px;
+  bottom: -20px;
+  font-size: 8rem;
+  font-weight: 900;
+  line-height: 1;
+  color: rgba(0, 0, 0, 0.02);
+  z-index: 0;
+  transition: all 0.5s ease;
+  font-family: 'Arial Black', sans-serif;
+}
+
+.process-card:hover .process-step-number {
+  color: rgba(31, 130, 192, 0.05);
+  transform: scale(1.1) translate(-10px, -10px);
+}
+
+.process-icon-box {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #1f82c0, #2dc4ff);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 10px 20px rgba(31, 130, 192, 0.3);
+  position: relative;
+  z-index: 1;
+  transition: all 0.3s ease;
+}
+
+.process-card:nth-child(2n) .process-icon-box {
+  background: linear-gradient(135deg, #eb6c1f, #ff9655);
+  box-shadow: 0 10px 20px rgba(235, 108, 31, 0.3);
+}
+
+.process-card:hover .process-icon-box {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.process-card:nth-child(2n):hover .process-icon-box {
+  transform: scale(1.1) rotate(-5deg);
+}
+
+.process-title {
+  font-weight: 800;
+  font-size: 1.4rem;
+  color: #1a1a1a;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.process-desc {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+  position: relative;
+  z-index: 1;
+}
+
+.process-arrow {
+  position: absolute;
+  right: -20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgba(31, 130, 192, 0.4);
+  z-index: 10;
+  animation: floatHorizontal 2s infinite ease-in-out;
+}
+
+@keyframes floatHorizontal {
+  0% { transform: translate(0, -50%); }
+  50% { transform: translate(5px, -50%); }
+  100% { transform: translate(0, -50%); }
+}
+
+@media (max-width: 991px) {
+  .process-arrow {
+    display: none;
+  }
+}

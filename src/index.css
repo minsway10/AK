@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography Enhancements */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  letter-spacing: -0.03em;
+}
+
+/* Hover Effects */
+.hover-effect {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-effect:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Navbar Customization */
+.navbar-nav .nav-link {
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:not(.btn)::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 50%;
+  background-color: #0d6efd;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.navbar-nav .nav-link:not(.btn):hover::after {
+  width: 80%;
+}
+
+.hover-white {
+  transition: color 0.3s ease;
+}
+
+.hover-white:hover {
+  color: #fff !important;
+}
+
+/* Swiper Customization */
+.industries-swiper {
+  padding-bottom: 50px !important;
+  padding-top: 20px !important;
+}
+
+.swiper-slide {
+  transition: all 0.3s ease;
+}
+
+
+
+.swiper-pagination-bullet {
+  background: rgba(255, 255, 255, 0.5) !important;
+}
+
+.swiper-pagination-bullet-active {
+  background: #00e5ff !important;
+}
+
+/* Carousel Overlay for Better Text Visibility */
+.carousel-item::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* background: rgba(0, 0, 0, 0.5); */
+}
+
+.carousel-caption {
+  z-index: 10;
+  bottom: 30% !important;
+}
+
+.btn {
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Fix for Swiper pagination overlapping cards in portfolio sections */
+.portfolio-swiper {
+  padding-bottom: 20px !important;
+}
+
+.portfolio-swiper .swiper-pagination {
+  position: relative !important;
+  margin-top: 30px !important;
+  bottom: 0 !important;
+}
+
+/* Responsive height for mobile app images */
+.mobile-app-img-container {
+  height: 250px;
+}
+
+@media (min-width: 768px) and (max-width: 1440px) {
+  .mobile-app-img-container {
+    height: 220px !important;
+  }
+}
+
+/* Continuous Testimonial Carousel override */
+.testimonials-swiper .swiper-wrapper {
+  transition-timing-function: linear !important;
+}
+
+/* Responsive height for hero carousel images on desktop/laptop view */
+@media (min-width: 992px) {
+  .hero-carousel .carousel-item img {
+    height: 550px !important;
+  }
+}

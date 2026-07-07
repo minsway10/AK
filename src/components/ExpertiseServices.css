@@ -1,0 +1,57 @@
+.expertise-services {
+  overflow: hidden;
+  position: relative;
+}
+
+.expertise-tab-btn {
+  background: transparent;
+  color: white;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.expertise-tab-btn:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.expertise-tab-btn.active-tab {
+  background: rgba(255, 255, 255, 0.2) !important;
+}
+
+.tab-icon-wrapper {
+  background: rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.expertise-tab-btn.active-tab .tab-icon-wrapper {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.expertise-img-wrapper {
+  perspective: 1000px;
+}
+
+.expertise-glow {
+  animation: pulse-glow 3s infinite alternate;
+}
+
+@keyframes pulse-glow {
+  0% {
+    opacity: 0.15;
+    transform: scale(0.7);
+  }
+  100% {
+    opacity: 0.3;
+    transform: scale(0.9);
+  }
+}
+
+.expertise-btn {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.expertise-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2) !important;
+}
